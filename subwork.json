@@ -507,7 +507,7 @@
     }
   },
   {
-    "remarks": "🇭🇰 Гонконг · 🤖 1/1 | @RUXVPN",
+    "remarks": "🇭🇰 Гонконг · 🚫 Gemini | @RUXVPN",
     "log": {
       "loglevel": "warning"
     },
@@ -581,7 +581,7 @@
             "fingerprint": "firefox"
           }
         },
-        "tag": "hk-gem-001"
+        "tag": "hk-g-001"
       },
       {
         "protocol": "freedom",
@@ -594,7 +594,7 @@
     ],
     "observatory": {
       "subjectSelector": [
-        "hk-gem-"
+        "hk-g-"
       ],
       "probeUrl": "https://www.gstatic.com/generate_204",
       "probeInterval": "5m",
@@ -1006,14 +1006,14 @@
         {
           "type": "field",
           "network": "tcp,udp",
-          "balancerTag": "hk-gem-balancer"
+          "balancerTag": "hk-g-balancer"
         }
       ],
       "balancers": [
         {
-          "tag": "hk-gem-balancer",
+          "tag": "hk-g-balancer",
           "selector": [
-            "hk-gem-"
+            "hk-g-"
           ],
           "strategy": {
             "type": "leastPing"
@@ -1530,7 +1530,7 @@
     }
   },
   {
-    "remarks": "🇫🇮 Финляндия · 🚫 Gemini | @RUXVPN",
+    "remarks": "🇹🇷 Турция · 🤖 1/1 | @RUXVPN",
     "log": {
       "loglevel": "warning"
     },
@@ -1584,11 +1584,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "193.223.106.53",
-              "port": 2053,
+              "address": "tuyoyturk.lanluma.ir",
+              "port": 20907,
               "users": [
                 {
-                  "id": "c316c2e7-dcf3-41f4-82c2-0f45db25fff2",
+                  "id": "09599649-4ba3-44b2-8ab7-05079a4add13",
                   "encryption": "none"
                 }
               ]
@@ -1596,22 +1596,23 @@
           ]
         },
         "streamSettings": {
-          "network": "grpc",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "2ip.io",
-            "fingerprint": "firefox",
-            "publicKey": "FtdsU_DLWDJ1Fk7NESJAy_S0ezFFL_gaslsFDF23KCw",
-            "shortId": "7fe0c1c54e89aaae",
-            "spiderX": "/"
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "b5.dl-netprime.com",
+            "alpn": [
+              "http/1.1"
+            ],
+            "fingerprint": "chrome"
           },
-          "grpcSettings": {
-            "serviceName": "ApiMapsYandex",
-            "authority": "",
-            "multiMode": false
+          "wsSettings": {
+            "path": "/ws-tr",
+            "headers": {
+              "Host": "b5.dl-netprime.com"
+            }
           }
         },
-        "tag": "fi-g-001"
+        "tag": "tr-gem-001"
       },
       {
         "protocol": "freedom",
@@ -1624,7 +1625,7 @@
     ],
     "observatory": {
       "subjectSelector": [
-        "fi-g-"
+        "tr-gem-"
       ],
       "probeUrl": "https://www.gstatic.com/generate_204",
       "probeInterval": "5m",
@@ -2036,14 +2037,14 @@
         {
           "type": "field",
           "network": "tcp,udp",
-          "balancerTag": "fi-g-balancer"
+          "balancerTag": "tr-gem-balancer"
         }
       ],
       "balancers": [
         {
-          "tag": "fi-g-balancer",
+          "tag": "tr-gem-balancer",
           "selector": [
-            "fi-g-"
+            "tr-gem-"
           ],
           "strategy": {
             "type": "leastPing"
