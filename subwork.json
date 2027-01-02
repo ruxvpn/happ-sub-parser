@@ -1,6 +1,6 @@
 [
   {
-    "remarks": "🇩🇪 Германия · 🚫 Gemini | @RUXVPN",
+    "remarks": "🇩🇪 Германия · 🤖 1/1 | @RUXVPN",
     "log": {
       "loglevel": "warning"
     },
@@ -54,11 +54,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "188.72.112.4",
-              "port": 443,
+              "address": "104.171.139.195",
+              "port": 5003,
               "users": [
                 {
-                  "id": "fb300475-c36e-426c-b099-91c7ca56e7d6",
+                  "id": "4a2baeb9-70bf-444f-9621-ddddc27d0526",
                   "encryption": "none"
                 }
               ]
@@ -69,43 +69,43 @@
           "network": "xhttp",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "de-cdn.uprvpnlisa.online"
+            "serverName": "de.centermass.net",
+            "alpn": [
+              "h2"
+            ],
+            "fingerprint": "firefox"
           },
           "xhttpSettings": {
-            "path": "/api/v4/sync/",
+            "path": "/media/playback/v1/SessionGateway",
             "mode": "packet-up",
-            "host": "de-cdn.uprvpnlisa.online",
+            "host": "de.centermass.net",
             "extra": {
-              "host": "de-cdn.uprvpnlisa.online",
-              "mode": "packet-up",
-              "path": "/api/v4/sync/",
+              "scMaxEachPostBytes": "262144-524288",
+              "scMinPostsIntervalMs": "20-40",
+              "seqKey": "part",
+              "seqPlacement": "query",
+              "sessionIDKey": "upload_id",
+              "sessionIDLength": "20-24",
+              "sessionIDPlacement": "query",
+              "sessionIDTable": "Base62",
+              "uplinkDataPlacement": "body",
+              "uplinkHTTPMethod": "POST",
               "xmux": {
                 "cMaxReuseTimes": 0,
-                "maxConcurrency": "16-32",
-                "maxConnections": 0
+                "hKeepAlivePeriod": 0,
+                "hMaxRequestTimes": "600-900",
+                "hMaxReusableSecs": "1800-3000",
+                "maxConnections": 3
               },
-              "seqKey": "sync_seq",
-              "sessionKey": "sync_sid",
-              "xPaddingKey": "_st",
-              "seqPlacement": "cookie",
-              "sessionIDKey": "sync_sid",
-              "uplinkDataKey": "X-Sync-Part",
-              "xPaddingBytes": "100-1000",
-              "xPaddingHeader": "X-Sync-Token",
+              "xPaddingBytes": "24-48",
+              "xPaddingHeader": "X-Request-Id",
               "xPaddingMethod": "tokenish",
-              "uplinkChunkSize": "16000-20000",
-              "sessionPlacement": "cookie",
-              "uplinkHTTPMethod": "GET",
               "xPaddingObfsMode": true,
-              "xPaddingPlacement": "queryInHeader",
-              "scMaxEachPostBytes": "40000-44000",
-              "sessionIDPlacement": "cookie",
-              "uplinkDataPlacement": "header",
-              "scMinPostsIntervalMs": "2-5"
+              "xPaddingPlacement": "header"
             }
           }
         },
-        "tag": "de-g-001"
+        "tag": "de-gem-001"
       },
       {
         "protocol": "freedom",
@@ -118,7 +118,7 @@
     ],
     "observatory": {
       "subjectSelector": [
-        "de-g-"
+        "de-gem-"
       ],
       "probeUrl": "https://www.gstatic.com/generate_204",
       "probeInterval": "5m",
@@ -530,14 +530,14 @@
         {
           "type": "field",
           "network": "tcp,udp",
-          "balancerTag": "de-g-balancer"
+          "balancerTag": "de-gem-balancer"
         }
       ],
       "balancers": [
         {
-          "tag": "de-g-balancer",
+          "tag": "de-gem-balancer",
           "selector": [
-            "de-g-"
+            "de-gem-"
           ],
           "strategy": {
             "type": "leastPing"
@@ -547,7 +547,7 @@
     }
   },
   {
-    "remarks": "🇳🇱 Нидерланды · 🤖 1/1 | @RUXVPN",
+    "remarks": "🇹🇭 Таиланд · 🤖 1/1 | @RUXVPN",
     "log": {
       "loglevel": "warning"
     },
@@ -601,30 +601,35 @@
         "settings": {
           "vnext": [
             {
-              "address": "37.49.229.54",
+              "address": "thelastvpn.alwaysdata.net",
               "port": 443,
               "users": [
                 {
-                  "id": "b219ab9a-60c9-4a9f-8797-d062f4a5ef45",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "a1b2c3d4-7710-4e11-8a11-111111111205",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "media.rustle.vip",
-            "fingerprint": "firefox",
-            "publicKey": "oVHeon8tSGGG8ToktcgwBrAa0uTEaannTR9yZKShtiQ",
-            "shortId": "8bee1ab3244896b4",
-            "spiderX": "/"
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "thelastvpn.alwaysdata.net",
+            "alpn": [
+              "http/1.1"
+            ],
+            "fingerprint": "firefox"
+          },
+          "wsSettings": {
+            "path": "/9e22c3d62b2a?ed=2048",
+            "headers": {
+              "Host": "thelastvpn.alwaysdata.net"
+            }
           }
         },
-        "tag": "nl-gem-001"
+        "tag": "th-gem-001"
       },
       {
         "protocol": "freedom",
@@ -637,7 +642,7 @@
     ],
     "observatory": {
       "subjectSelector": [
-        "nl-gem-"
+        "th-gem-"
       ],
       "probeUrl": "https://www.gstatic.com/generate_204",
       "probeInterval": "5m",
@@ -1049,14 +1054,14 @@
         {
           "type": "field",
           "network": "tcp,udp",
-          "balancerTag": "nl-gem-balancer"
+          "balancerTag": "th-gem-balancer"
         }
       ],
       "balancers": [
         {
-          "tag": "nl-gem-balancer",
+          "tag": "th-gem-balancer",
           "selector": [
-            "nl-gem-"
+            "th-gem-"
           ],
           "strategy": {
             "type": "leastPing"
